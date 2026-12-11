@@ -1,0 +1,10 @@
+{
+  "name": "cilwe_m",
+  "q": 0.9,
+  "ms": [5000, 15000],
+  "seed": 0,
+  "ofile": "results/test_cilwe_m.json",
+  "tau": 39,
+  "error_abs": 156,
+  "max_iter": 100
+}

@@ -1,0 +1,9 @@
+{
+  "name": "cilwe_q",
+  "qs": [0.2],
+  "m_max": 1000,
+  "m_granularity": 10,
+  "m_tolerance": 0.01,
+  "seed": 0,
+  "ofile": "results/test_cilwe_q.json"
+}

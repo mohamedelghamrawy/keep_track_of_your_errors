@@ -1,0 +1,12 @@
+{
+  "name": "attack_m",
+  "ms": [100, 200, 300],
+  "q": 1.0,
+  "reuse_samples": true,
+  "all_bits": false,
+  "enable_bp": true,
+  "enable_linreg": true,
+  "enable_cauchy": false,
+  "seed": 0,
+  "ofile": "results/test_attack_m.json"
+}

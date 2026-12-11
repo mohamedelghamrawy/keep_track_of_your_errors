@@ -1,0 +1,11 @@
+{
+  "name": "ilwe",
+  "ms": [100, 200, 300],
+  "tau": 39,
+  "dist_a": "binomial",
+  "dist_e": "binomial",
+  "dist_param_a": 10,
+  "dist_param_e": 10,
+  "seed": 0,
+  "ofile": "results/test_ilwe.json"
+}

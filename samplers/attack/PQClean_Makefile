@@ -1,0 +1,25 @@
+# This Makefile can be used with GNU Make or BSD Make
+
+LIB=libml-dsa-44_clean.so
+HEADERS=api.h ntt.h packing.h params.h poly.h polyvec.h reduce.h rounding.h sign.h symmetric.h 
+OBJECTS=ntt.o packing.o poly.o polyvec.o reduce.o rounding.o sign.o symmetric-shake.o 
+
+CFLAGS=-O3 -fPIC -Wall -Wextra -Wpedantic -Werror -Wmissing-prototypes -Wredundant-decls -std=c99 -I../../../common $(EXTRAFLAGS)
+LDFLAGS=-shared
+COMMON_OBJS=../../../common/fips202.o ../../../common/randombytes.o
+
+all: $(LIB)
+
+%.o: %.c $(HEADERS)
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+../../../common/%.o: ../../../common/%.c
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+$(LIB): $(OBJECTS) $(COMMON_OBJS)
+	$(CC) $(LDFLAGS) -o $@ $(OBJECTS) $(COMMON_OBJS)
+
+clean:
+	$(RM) $(OBJECTS)
+	$(RM) $(COMMON_OBJS)
+	$(RM) $(LIB)

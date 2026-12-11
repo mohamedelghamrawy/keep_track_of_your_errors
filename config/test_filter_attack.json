@@ -1,0 +1,11 @@
+{
+  "name": "filter_attack",
+  "filter_types": ["info_gain", "entropy", "random"],
+  "ms": [9000, 9500, 10000, 10500, 11000, 11500, 12000],
+  "filters": [100, 80, 60, 40, 20],
+  "q": 1.0,
+  "all_bits": true,
+  "attack_threads": 1,
+  "seed": 0,
+  "ofile": "results/test_filter_attack.json"
+}

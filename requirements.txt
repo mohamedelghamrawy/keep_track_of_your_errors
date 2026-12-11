@@ -1,0 +1,8 @@
+numpy
+scipy
+click
+tqdm
+scikit-learn
+maturin
+pandas
+dilithium-py

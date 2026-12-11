@@ -1,0 +1,14 @@
+{
+  "name": "cilwe_q",
+  "qs": [0.91, 0.92, 0.93, 0.94, 0.95, 0.96, 0.97, 0.98, 0.99],
+  "m_max": 1000000,
+  "m_expansion_factor": 1.5,
+  "m_granularity": 100,
+  "m_tolerance": 0.01,
+  "tau": 49,
+  "error_abs": 392,
+  "enable_bp": true,
+  "enable_cauchy": false,
+  "seed": 0,
+  "ofile": "results/paper_cilwe_q_high_q_tau_49.json"
+}

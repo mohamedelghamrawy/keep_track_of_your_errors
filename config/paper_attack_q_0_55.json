@@ -1,0 +1,14 @@
+{
+  "name": "attack_m",
+  "attack_threads": 20,
+  "q": 0.55,
+  "ms": [1500000, 1550000, 1600000, 1650000, 1700000, 1750000, 1800000, 1850000, 1900000, 1950000, 2000000],
+  "all_bits": false,
+  "reuse_samples": true,
+  "enable_bp": true,
+  "enable_linreg": false,
+  "enable_cauchy": false,
+  "print_steps": 50000,
+  "seed": 0,
+  "ofile": "results/paper_attack_q_0_55.json"
+}
