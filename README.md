@@ -1,5 +1,16 @@
 # Keep Track of Your Errors: Solving ILWE and Improving Attacks on ML-DSA
 
+If you use this artifact in your work, please cite:
+```
+@misc{cryptoeprint:2026/2091,
+      author = {Mohamed ElGhamrawy and Thomas Eisenbarth and Julius Hermelink and Anja Rabich and Florian Sieck and Silvan Streit and Jonas Thietke and Zhiyuan Zhang},
+      title = {Keep Track of Your Errors: Solving {ILWE} and Improving Attacks on {ML}-{DSA}},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/2091},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/2091}
+}
+```
+
 ## Installation
 
 **Requirements**:
