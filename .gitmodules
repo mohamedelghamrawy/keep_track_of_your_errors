@@ -1,0 +1,3 @@
+[submodule "samplers/PQClean"]
+	path = samplers/attack/PQClean
+	url = https://github.com/PQClean/PQClean.git
